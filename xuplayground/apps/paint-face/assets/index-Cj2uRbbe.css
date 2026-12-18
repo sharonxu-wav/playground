@@ -1,0 +1,8 @@
+*{box-sizing:border-box;margin:0;padding:0}html,body,#root{background:#000;height:100%;overflow:hidden}
+
+/* Unified xuplayground H1/H2/H3 typography */
+body,button,div,span{font-family:var(--xu-font-sans,"DM Sans","Helvetica Neue",-apple-system,sans-serif)}
+h1,h2,h3{font-family:var(--xu-font-heading,"DM Sans","Helvetica Neue",-apple-system,sans-serif)!important;text-transform:none!important}
+h1{font-weight:700!important;letter-spacing:-.035em!important}
+h2{font-weight:600!important;letter-spacing:-.025em!important}
+h3,.xu-eyebrow{font-weight:600!important;letter-spacing:-.018em!important;text-transform:none!important}
